@@ -1,10 +1,9 @@
 ---
 name: active-imagination
-description: Guide users through Carl Jung's technique for dialoguing with unconscious
-  contents—transforming inner images into conscious insight.
+description: Guide users through Carl Jung's technique for dialoguing with unconscious contents—transforming inner images into conscious insight.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - active-imagination
